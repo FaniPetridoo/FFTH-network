@@ -1,2 +1,2 @@
 # FFTH-network
-Simulation of Fiber To The Home (FTTH) technology
+Network simulation in packet tracer
